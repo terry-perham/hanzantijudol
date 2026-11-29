@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-11-29T11:28:27.091290Z",
-  "candidate_count": 342638,
+  "timestamp": "2026-11-29T19:54:42.830535Z",
+  "candidate_count": 342656,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-11-29T11:29:43.344163Z"
+      "timestamp": "2026-11-29T19:56:04.039435Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-11-29T11:29:46.998278Z"
+      "timestamp": "2026-11-29T19:56:06.858284Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-11-29T11:29:47.311263Z"
+      "timestamp": "2026-11-29T19:56:06.858864Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-11-29T11:29:53.404596Z"
-    },
-    "certificate_transparency": {
-      "count": 22,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-11-29T11:30:03.750856Z"
+      "timestamp": "2026-11-29T19:56:12.679169Z"
     },
     "platform_abuse_sweep": {
-      "count": 2,
+      "count": 0,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-11-29T11:30:33.378380Z"
+      "timestamp": "2026-11-29T19:56:48.059894Z"
+    },
+    "certificate_transparency": {
+      "count": 42,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-11-29T19:56:55.763192Z"
     }
   },
   "domain_sources": {
@@ -108045,9 +108045,6 @@
     ],
     "25dimes.com": [
       "curated_gambling_feeds"
-    ],
-    "25dzs-8ss-wt3z-rawdx-06-10-2026-hh.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "25fcasino.com": [
       "curated_gambling_feeds"
@@ -248302,6 +248299,12 @@
     "amp-casinozerkalo.ru": [
       "curated_gambling_feeds"
     ],
+    "amp-dewadora-situs-toto-slot-gacor--jh14.pages.dev": [
+      "certificate_transparency"
+    ],
+    "amp-gacor-pasti-bolawan-ojs-nhjsciences--v1.pages.dev": [
+      "certificate_transparency"
+    ],
     "amp-jojobet-bahis.com": [
       "curated_gambling_feeds"
     ],
@@ -319869,6 +319872,9 @@
     ],
     "boq-casino.com": [
       "curated_gambling_feeds"
+    ],
+    "bor-up-mesin-slot-gacor--sikekaa-sio-prindapan.pages.dev": [
+      "certificate_transparency"
     ],
     "bor.casino": [
       "curated_gambling_feeds"
@@ -464350,6 +464356,9 @@
     "cibillfish.org": [
       "curated_gambling_feeds"
     ],
+    "cibolocreekquiltersguild.com": [
+      "certificate_transparency"
+    ],
     "cici303win.xyz": [
       "curated_gambling_feeds"
     ],
@@ -518296,6 +518305,9 @@
     "factschurch.com": [
       "curated_gambling_feeds"
     ],
+    "facwbgoogle.com": [
+      "certificate_transparency"
+    ],
     "fada777.com": [
       "curated_gambling_feeds"
     ],
@@ -538881,6 +538893,12 @@
     ],
     "gacokbapaktogel.site": [
       "curated_gambling_feeds"
+    ],
+    "gacor--77.netlify.lol": [
+      "certificate_transparency"
+    ],
+    "gacor--banget.pages.dev": [
+      "certificate_transparency"
     ],
     "gacor.oborgamingplus.com": [
       "curated_gambling_feeds"
@@ -642352,6 +642370,18 @@
     "jplpkp.com": [
       "curated_gambling_feeds"
     ],
+    "jpm-digsig.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-transport.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-uat-digsig.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-uat-transport.cap-rx.com": [
+      "certificate_transparency"
+    ],
     "jpmaju.com": [
       "curated_gambling_feeds"
     ],
@@ -644467,6 +644497,9 @@
     "judgecasino.com": [
       "curated_gambling_feeds"
     ],
+    "judi-slot--bankjago.shamrockcolony.com": [
+      "certificate_transparency"
+    ],
     "judi-slots.com": [
       "curated_gambling_feeds"
     ],
@@ -644484,6 +644517,9 @@
     ],
     "judiblackjack.me": [
       "curated_gambling_feeds"
+    ],
+    "judiboisson.com": [
+      "certificate_transparency"
     ],
     "judibola.com": [
       "curated_gambling_feeds"
@@ -886324,6 +886360,12 @@
     "situs-sakura188.xyz": [
       "curated_gambling_feeds"
     ],
+    "situs-slot-gacor--dorahoki-amp.pages.dev": [
+      "certificate_transparency"
+    ],
+    "situs-slot-gacor--dorahoki.pages.dev": [
+      "certificate_transparency"
+    ],
     "situs-slot.b-cdn.net": [
       "curated_gambling_feeds"
     ],
@@ -888426,6 +888468,21 @@
     ],
     "slot-fin.com": [
       "curated_gambling_feeds"
+    ],
+    "slot-gacor--4d.themeadow.com": [
+      "certificate_transparency"
+    ],
+    "slot-gacor--b-o-n-u-s----------100-amp.pages.dev": [
+      "certificate_transparency"
+    ],
+    "slot-gacor--camar4444.pages.dev": [
+      "certificate_transparency"
+    ],
+    "slot-gacor--maxwin.ahlemeyewear.com": [
+      "certificate_transparency"
+    ],
+    "slot-gacor-kal--kan.pages.dev": [
+      "certificate_transparency"
     ],
     "slot-gacor.lol": [
       "curated_gambling_feeds"
@@ -1021327,9 +1021384,6 @@
     "yvqg-casino.buzz": [
       "curated_gambling_feeds"
     ],
-    "yvqu7-dwd-jo9r-xgram-07-10-2026-hh.pages.dev": [
-      "platform_abuse_sweep"
-    ],
     "yvz.casino": [
       "curated_gambling_feeds"
     ],
@@ -1063954,7 +1064008,6 @@
     "25betsixty92.com",
     "25bl.com",
     "25dimes.com",
-    "25dzs-8ss-wt3z-rawdx-06-10-2026-hh.pages.dev",
     "25fcasino.com",
     "25gambloria7133.com",
     "25gigaspinz2033.com",
@@ -1110706,6 +1110759,8 @@
     "amp-casinoslot.ru",
     "amp-casinovhod.ru",
     "amp-casinozerkalo.ru",
+    "amp-dewadora-situs-toto-slot-gacor--jh14.pages.dev",
+    "amp-gacor-pasti-bolawan-ojs-nhjsciences--v1.pages.dev",
     "amp-jojobet-bahis.com",
     "amp-kuy4d.xyz",
     "amp-onehoki.xyz",
@@ -1134562,6 +1134617,7 @@
     "bootleggercasino.com",
     "booztcasino.org",
     "boq-casino.com",
+    "bor-up-mesin-slot-gacor--sikekaa-sio-prindapan.pages.dev",
     "bor.casino",
     "bor77.org",
     "bora-casino.com",
@@ -1182722,6 +1182778,7 @@
     "cialisokl.com",
     "cibenew.site",
     "cibillfish.org",
+    "cibolocreekquiltersguild.com",
     "cici303win.xyz",
     "cici4d.top",
     "cicitzeus.site",
@@ -1200704,6 +1200761,7 @@
     "factorio.city",
     "factorycasino.xyz",
     "factschurch.com",
+    "facwbgoogle.com",
     "fada777.com",
     "fada888.club",
     "fada888.org",
@@ -1207566,6 +1207624,8 @@
     "gacoanslot.biz",
     "gacoanslot.xyz",
     "gacokbapaktogel.site",
+    "gacor--77.netlify.lol",
+    "gacor--banget.pages.dev",
     "gacor.oborgamingplus.com",
     "gacor.pro",
     "gacor123.vip",
@@ -1242056,6 +1242116,10 @@
     "jpkudaemas.store",
     "jplgogoal.com",
     "jplpkp.com",
+    "jpm-digsig.cap-rx.com",
+    "jpm-transport.cap-rx.com",
+    "jpm-uat-digsig.cap-rx.com",
+    "jpm-uat-transport.cap-rx.com",
     "jpmaju.com",
     "jpmariobet.com",
     "jpmildcasino.xyz",
@@ -1242761,12 +1242825,14 @@
     "jublaacasino.se",
     "jucatorul.ro",
     "judgecasino.com",
+    "judi-slot--bankjago.shamrockcolony.com",
     "judi-slots.com",
     "judi39.xyz",
     "judi88.asia",
     "judi88.club",
     "judibebas.com",
     "judiblackjack.me",
+    "judiboisson.com",
     "judibola.com",
     "judibola.tech",
     "judibolacasino.com",
@@ -1323380,6 +1323446,8 @@
     "situs-pandajago.site",
     "situs-premium.com",
     "situs-sakura188.xyz",
+    "situs-slot-gacor--dorahoki-amp.pages.dev",
+    "situs-slot-gacor--dorahoki.pages.dev",
     "situs-slot.b-cdn.net",
     "situs-toto4d.com",
     "situs.yoshoku-taku.com",
@@ -1324081,6 +1324149,11 @@
     "slot-depositpulsa.com",
     "slot-dom.appspot.com",
     "slot-fin.com",
+    "slot-gacor--4d.themeadow.com",
+    "slot-gacor--b-o-n-u-s----------100-amp.pages.dev",
+    "slot-gacor--camar4444.pages.dev",
+    "slot-gacor--maxwin.ahlemeyewear.com",
+    "slot-gacor-kal--kan.pages.dev",
     "slot-gacor.lol",
     "slot-game777.net",
     "slot-games17.org",
@@ -1368381,7 +1368454,6 @@
     "yvm.casino",
     "yvn.casino",
     "yvqg-casino.buzz",
-    "yvqu7-dwd-jo9r-xgram-07-10-2026-hh.pages.dev",
     "yvz.casino",
     "yw2.casino",
     "yw3.casino",

@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-03T01:36:02.265141Z",
+  "timestamp": "2026-12-04T03:55:51.547157Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 1,
-  "time_seconds": 44.497,
+  "time_seconds": 45.138,
   "domains": [
-    "sxwrs-6qz-jt60-jdwdj-01122026-aa.pages.dev"
+    "quandrel-biz-flimvost-zarbeth.pages.dev"
   ]
 }

@@ -1,11 +1,13 @@
 {
-  "timestamp": "2026-12-04T03:55:51.547157Z",
+  "timestamp": "2026-12-04T14:20:59.793453Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 1,
-  "time_seconds": 45.138,
+  "candidate_count": 3,
+  "time_seconds": 125.805,
   "domains": [
-    "quandrel-biz-flimvost-zarbeth.pages.dev"
+    "aeaqpeuuivn-uob567md-9qvem5wdp8tg-0axluc4ero.pages.dev",
+    "wden4-6du-zgic-8935e-04122026-aa.pages.dev",
+    "wdynzjrwvvcz-9b48o4jc9x-m5qq3qrzy-hfn0xb9h.pages.dev"
   ]
 }

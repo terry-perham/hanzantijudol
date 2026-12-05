@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-05T15:12:40.952461Z",
+  "timestamp": "2026-12-05T23:50:48.761299Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 2,
-  "time_seconds": 44.182,
+  "time_seconds": 49.921,
   "domains": [
     "pgslot-truewallet-official.pages.dev",
     "wdnpv-rjr-77wx-clm01-04122026-hh.pages.dev"

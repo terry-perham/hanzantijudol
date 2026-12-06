@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-06T15:12:54.400590Z",
+  "timestamp": "2026-12-06T23:55:57.505128Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 1,
-  "time_seconds": 44.012,
+  "time_seconds": 43.651,
   "domains": [
     "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev"
   ]

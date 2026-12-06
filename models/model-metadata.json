@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T11:37:38.841797Z",
+  "timestamp": "2026-12-06T11:30:10.450844Z",
   "model_type": "sentence-transformers",
   "base_model": "all-MiniLM-L6-v2",
   "training_mode": "calibration-only",

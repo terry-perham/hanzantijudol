@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-07T06:00:15.473383Z",
+  "timestamp": "2026-12-07T18:54:01.389136Z",
   "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-07T06:01:29.074389Z"
-    },
-    "osint_community": {
-      "count": 0,
-      "file": "data/candidates_d.json",
-      "timestamp": "2026-12-07T06:01:30.881271Z"
+      "timestamp": "2026-12-07T18:55:11.266232Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-07T06:01:32.190790Z"
+      "timestamp": "2026-12-07T18:55:14.113036Z"
     },
-    "government_scanning": {
+    "osint_community": {
       "count": 0,
-      "file": "data/candidates_c.json",
-      "timestamp": "2026-12-07T06:01:37.878541Z"
+      "file": "data/candidates_d.json",
+      "timestamp": "2026-12-07T18:55:14.876527Z"
     },
     "certificate_transparency": {
       "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-07T06:01:51.024230Z"
+      "timestamp": "2026-12-07T18:55:18.713543Z"
+    },
+    "government_scanning": {
+      "count": 0,
+      "file": "data/candidates_c.json",
+      "timestamp": "2026-12-07T18:55:20.078962Z"
     },
     "platform_abuse_sweep": {
       "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-07T06:02:13.238633Z"
+      "timestamp": "2026-12-07T18:55:56.056734Z"
     }
   },
   "domain_sources": {
@@ -288897,6 +288897,9 @@
     ],
     "beti-betcasino.ch": [
       "curated_gambling_feeds"
+    ],
+    "beti2018.github.io": [
+      "platform_abuse_sweep"
     ],
     "betibet-casino-at.com": [
       "curated_gambling_feeds"
@@ -887074,9 +887077,6 @@
     "skl.de": [
       "curated_gambling_feeds"
     ],
-    "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev": [
-      "platform_abuse_sweep"
-    ],
     "skol-casino-website.com": [
       "curated_gambling_feeds"
     ],
@@ -1124169,6 +1124169,7 @@
     "bethubcasino8552.com",
     "bethubcasinos.com",
     "beti-betcasino.ch",
+    "beti2018.github.io",
     "betibet-casino-at.com",
     "betibet-casino.ch",
     "betibet.com",
@@ -1323561,7 +1323562,6 @@
     "skkbet.com",
     "skkn.casino",
     "skl.de",
-    "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev",
     "skol-casino-website.com",
     "skol-casino.se",
     "skolaku.com",

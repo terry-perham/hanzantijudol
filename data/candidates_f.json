@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-07T06:02:13.238008Z",
+  "timestamp": "2026-12-07T18:55:56.056102Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 1,
-  "time_seconds": 44.158,
+  "time_seconds": 44.782,
   "domains": [
-    "skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev"
+    "beti2018.github.io"
   ]
 }

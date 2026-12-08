@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-07T18:54:01.389136Z",
+  "timestamp": "2026-12-08T07:00:39.900999Z",
   "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-07T18:55:11.266232Z"
+      "timestamp": "2026-12-08T07:01:51.779281Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-07T18:55:14.113036Z"
+      "timestamp": "2026-12-08T07:01:54.732538Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-07T18:55:14.876527Z"
+      "timestamp": "2026-12-08T07:01:56.163658Z"
     },
     "certificate_transparency": {
       "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-07T18:55:18.713543Z"
+      "timestamp": "2026-12-08T07:01:59.534062Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-07T18:55:20.078962Z"
+      "timestamp": "2026-12-08T07:02:01.605593Z"
     },
     "platform_abuse_sweep": {
       "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-07T18:55:56.056734Z"
+      "timestamp": "2026-12-08T07:02:39.060172Z"
     }
   },
   "domain_sources": {
@@ -288897,9 +288897,6 @@
     ],
     "beti-betcasino.ch": [
       "curated_gambling_feeds"
-    ],
-    "beti2018.github.io": [
-      "platform_abuse_sweep"
     ],
     "betibet-casino-at.com": [
       "curated_gambling_feeds"
@@ -754273,6 +754270,9 @@
     "netflix-casino.pl": [
       "curated_gambling_feeds"
     ],
+    "netflix-clone-project-beta.vercel.app": [
+      "platform_abuse_sweep"
+    ],
     "netflixbet24.com": [
       "curated_gambling_feeds"
     ],
@@ -1124169,7 +1124169,6 @@
     "bethubcasino8552.com",
     "bethubcasinos.com",
     "beti-betcasino.ch",
-    "beti2018.github.io",
     "betibet-casino-at.com",
     "betibet-casino.ch",
     "betibet.com",
@@ -1279294,6 +1279293,7 @@
     "netflix-casino.jetzt",
     "netflix-casino.net",
     "netflix-casino.pl",
+    "netflix-clone-project-beta.vercel.app",
     "netflixbet24.com",
     "netflixcasino-au.com",
     "netflixcasino-aud.com",

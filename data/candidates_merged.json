@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-08T07:00:39.900999Z",
-  "candidate_count": 342615,
+  "timestamp": "2026-12-08T21:08:51.983739Z",
+  "candidate_count": 342616,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-08T07:01:51.779281Z"
+      "timestamp": "2026-12-08T21:09:56.969749Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-08T07:01:54.732538Z"
+      "timestamp": "2026-12-08T21:09:59.402976Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-08T07:01:56.163658Z"
-    },
-    "certificate_transparency": {
-      "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-08T07:01:59.534062Z"
+      "timestamp": "2026-12-08T21:10:01.179556Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-08T07:02:01.605593Z"
+      "timestamp": "2026-12-08T21:10:05.812831Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-08T21:10:19.310454Z"
     },
     "platform_abuse_sweep": {
-      "count": 1,
+      "count": 2,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-08T07:02:39.060172Z"
+      "timestamp": "2026-12-08T21:10:40.598143Z"
     }
   },
   "domain_sources": {
@@ -242856,6 +242856,9 @@
     ],
     "airbetswap.xyz": [
       "curated_gambling_feeds"
+    ],
+    "airbnb-bice-beta.vercel.app": [
+      "platform_abuse_sweep"
     ],
     "airbook247.com": [
       "curated_gambling_feeds"
@@ -669850,6 +669853,9 @@
     "lanndingi.com": [
       "curated_gambling_feeds"
     ],
+    "lanp5-rd7-dwd5-8e56s-06122026-aa.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "lantai6.casino": [
       "curated_gambling_feeds"
     ],
@@ -754269,9 +754275,6 @@
     ],
     "netflix-casino.pl": [
       "curated_gambling_feeds"
-    ],
-    "netflix-clone-project-beta.vercel.app": [
-      "platform_abuse_sweep"
     ],
     "netflixbet24.com": [
       "curated_gambling_feeds"
@@ -1108822,6 +1108825,7 @@
     "airbet888.store",
     "airbets88.xyz",
     "airbetswap.xyz",
+    "airbnb-bice-beta.vercel.app",
     "airbook247.com",
     "airbornebets.xyz",
     "airbornecasino.xyz",
@@ -1251153,6 +1251157,7 @@
     "lanjutttm.xyz",
     "lanmassage.net",
     "lanndingi.com",
+    "lanp5-rd7-dwd5-8e56s-06122026-aa.pages.dev",
     "lantai6.casino",
     "lantai6.pro",
     "lantanasherbetstudio.com",
@@ -1279293,7 +1279298,6 @@
     "netflix-casino.jetzt",
     "netflix-casino.net",
     "netflix-casino.pl",
-    "netflix-clone-project-beta.vercel.app",
     "netflixbet24.com",
     "netflixcasino-au.com",
     "netflixcasino-aud.com",

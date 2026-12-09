@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-08T21:10:40.597510Z",
+  "timestamp": "2026-12-09T09:27:48.722508Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 2,
-  "time_seconds": 43.621,
+  "time_seconds": 43.977,
   "domains": [
     "airbnb-bice-beta.vercel.app",
-    "lanp5-rd7-dwd5-8e56s-06122026-aa.pages.dev"
+    "netflix-clone-project-beta.vercel.app"
   ]
 }

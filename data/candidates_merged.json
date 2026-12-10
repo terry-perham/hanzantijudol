@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-10T02:19:59.271964Z",
-  "candidate_count": 343104,
+  "timestamp": "2026-12-10T17:41:23.661281Z",
+  "candidate_count": 343102,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-10T02:21:17.733471Z"
+      "timestamp": "2026-12-10T17:42:31.692249Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-10T02:21:20.430303Z"
+      "timestamp": "2026-12-10T17:42:35.140374Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-10T02:21:21.768689Z"
+      "timestamp": "2026-12-10T17:42:36.584649Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-10T02:21:26.956160Z"
-    },
-    "platform_abuse_sweep": {
-      "count": 3,
-      "file": "data/candidates_f.json",
-      "timestamp": "2026-12-10T02:22:02.456280Z"
+      "timestamp": "2026-12-10T17:42:42.167547Z"
     },
     "certificate_transparency": {
       "count": 491,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-10T02:22:03.331512Z"
+      "timestamp": "2026-12-10T17:43:06.324396Z"
+    },
+    "platform_abuse_sweep": {
+      "count": 1,
+      "file": "data/candidates_f.json",
+      "timestamp": "2026-12-10T17:43:21.969438Z"
     }
   },
   "domain_sources": {
@@ -158329,6 +158329,9 @@
     "5ae7775.com": [
       "curated_gambling_feeds"
     ],
+    "5afhd7tbgv-kmwd4xga9o-oe5uycy8-0px5nxfkl-p03xqss02v3.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "5ag88.com": [
       "curated_gambling_feeds"
     ],
@@ -285528,9 +285531,6 @@
     ],
     "bet9zm.com": [
       "curated_gambling_feeds"
-    ],
-    "beta-instagram.vercel.app": [
-      "platform_abuse_sweep"
     ],
     "beta123.info": [
       "curated_gambling_feeds"
@@ -912147,9 +912147,6 @@
     "spotbetgame993.com": [
       "curated_gambling_feeds"
     ],
-    "spotify-client-beta.vercel.app": [
-      "platform_abuse_sweep"
-    ],
     "spotlight29.casino": [
       "curated_gambling_feeds"
     ],
@@ -946088,9 +946085,6 @@
     ],
     "truststakecasinos.com": [
       "curated_gambling_feeds"
-    ],
-    "trustwalletindia-beta.vercel.app": [
-      "platform_abuse_sweep"
     ],
     "trustworthyonlinecasinosca.com": [
       "curated_gambling_feeds"
@@ -1082121,6 +1082115,7 @@
     "5abetaa.com",
     "5abetsorte.com",
     "5ae7775.com",
+    "5afhd7tbgv-kmwd4xga9o-oe5uycy8-0px5nxfkl-p03xqss02v3.pages.dev",
     "5ag88.com",
     "5agks.com",
     "5ah.casino",
@@ -1124521,7 +1124516,6 @@
     "bet9zj.com",
     "bet9zl.com",
     "bet9zm.com",
-    "beta-instagram.vercel.app",
     "beta123.info",
     "beta138cherss.xyz",
     "beta138raja.xyz",
@@ -1333393,7 +1333387,6 @@
     "spotbetgame799.com",
     "spotbetgame957.com",
     "spotbetgame993.com",
-    "spotify-client-beta.vercel.app",
     "spotlight29.casino",
     "spotpokerclub.ru",
     "spotui.com",
@@ -1344707,7 +1344700,6 @@
     "trustsstakecasino.co.uk",
     "truststake1.com",
     "truststakecasinos.com",
-    "trustwalletindia-beta.vercel.app",
     "trustworthyonlinecasinosca.com",
     "truuebluebets.com",
     "trvaycasino.net",

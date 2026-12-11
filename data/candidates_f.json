@@ -1,11 +1,12 @@
 {
-  "timestamp": "2026-12-10T17:43:21.968771Z",
+  "timestamp": "2026-12-11T08:54:09.859420Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 1,
-  "time_seconds": 50.27,
+  "candidate_count": 2,
+  "time_seconds": 47.391,
   "domains": [
-    "5afhd7tbgv-kmwd4xga9o-oe5uycy8-0px5nxfkl-p03xqss02v3.pages.dev"
+    "22nfy-bvp-nxcg-wds1t-07122026-aa.pages.dev",
+    "netflix-clone-nine-beta-20.vercel.app"
   ]
 }

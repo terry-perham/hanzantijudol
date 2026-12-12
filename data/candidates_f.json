@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-11T08:54:09.859420Z",
+  "timestamp": "2026-12-12T02:09:37.026779Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 2,
-  "time_seconds": 47.391,
+  "time_seconds": 45.483,
   "domains": [
-    "22nfy-bvp-nxcg-wds1t-07122026-aa.pages.dev",
-    "netflix-clone-nine-beta-20.vercel.app"
+    "bet-facebook.blogspot.com",
+    "netflix-clon-eight-beta.vercel.app"
   ]
 }

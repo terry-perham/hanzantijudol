@@ -1,11 +1,13 @@
 {
-  "timestamp": "2026-12-12T17:44:41.044827Z",
+  "timestamp": "2026-12-13T07:21:14.900916Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 1,
-  "time_seconds": 47.599,
+  "candidate_count": 3,
+  "time_seconds": 49.893,
   "domains": [
-    "bet-facebook.blogspot.com"
+    "4792482-nmlwzjnk-hrabkdsrtc-vvuvapanwd.pages.dev",
+    "sp28ct11-vemkaro-biz-luzmeka-dafgs-hjwda-kfse.pages.dev",
+    "viewdata-details-7b44.s2739.workers.dev"
   ]
 }

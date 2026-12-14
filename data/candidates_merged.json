@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-14T00:29:50.003256Z",
-  "candidate_count": 343096,
+  "timestamp": "2026-12-14T18:27:41.221824Z",
+  "candidate_count": 343103,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-14T00:31:00.421634Z"
-    },
-    "curated_gambling_feeds": {
-      "count": 342614,
-      "file": "data/candidates_e.json",
-      "timestamp": "2026-12-14T00:31:02.750095Z"
+      "timestamp": "2026-12-14T18:28:51.135914Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-14T00:31:06.435830Z"
+      "timestamp": "2026-12-14T18:28:52.850717Z"
+    },
+    "curated_gambling_feeds": {
+      "count": 342614,
+      "file": "data/candidates_e.json",
+      "timestamp": "2026-12-14T18:28:53.923500Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-14T00:31:09.174501Z"
-    },
-    "certificate_transparency": {
-      "count": 485,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-14T00:31:39.892770Z"
+      "timestamp": "2026-12-14T18:29:00.463984Z"
     },
     "platform_abuse_sweep": {
-      "count": 1,
+      "count": 2,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-14T00:31:44.625583Z"
+      "timestamp": "2026-12-14T18:29:36.180999Z"
+    },
+    "certificate_transparency": {
+      "count": 491,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-14T18:29:46.691585Z"
     }
   },
   "domain_sources": {
@@ -8424,6 +8424,9 @@
     ],
     "0cs.casino": [
       "curated_gambling_feeds"
+    ],
+    "0df9g-b10-3fm8-3pswd-12122026-aa.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "0dm.casino": [
       "curated_gambling_feeds"
@@ -464491,6 +464494,9 @@
     "cibillfish.org": [
       "curated_gambling_feeds"
     ],
+    "cibolocreekquiltersguild.com": [
+      "certificate_transparency"
+    ],
     "cici303win.xyz": [
       "curated_gambling_feeds"
     ],
@@ -642638,6 +642644,18 @@
     "jplpkp.com": [
       "curated_gambling_feeds"
     ],
+    "jpm-digsig.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-transport.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-uat-digsig.cap-rx.com": [
+      "certificate_transparency"
+    ],
+    "jpm-uat-transport.cap-rx.com": [
+      "certificate_transparency"
+    ],
     "jpmaju.com": [
       "curated_gambling_feeds"
     ],
@@ -644774,6 +644792,9 @@
     "judiblackjack.me": [
       "curated_gambling_feeds"
     ],
+    "judiboisson.com": [
+      "certificate_transparency"
+    ],
     "judibola.com": [
       "curated_gambling_feeds"
     ],
@@ -646759,6 +646780,9 @@
     ],
     "jvu.casino": [
       "curated_gambling_feeds"
+    ],
+    "jvzea-y40-wh4a-wdzm1-11122026-aa.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "jw0.casino": [
       "curated_gambling_feeds"
@@ -991389,9 +991413,6 @@
     "whatcasinos.com": [
       "curated_gambling_feeds"
     ],
-    "whats-app-beta.vercel.app": [
-      "platform_abuse_sweep"
-    ],
     "whats777.com": [
       "curated_gambling_feeds"
     ],
@@ -1032129,6 +1032150,7 @@
     "0cf.casino",
     "0cj.casino",
     "0cs.casino",
+    "0df9g-b10-3fm8-3pswd-12122026-aa.pages.dev",
     "0dm.casino",
     "0dr.casino",
     "0e5.casino",
@@ -1184151,6 +1184173,7 @@
     "cialisokl.com",
     "cibenew.site",
     "cibillfish.org",
+    "cibolocreekquiltersguild.com",
     "cici303win.xyz",
     "cici4d.top",
     "cicitzeus.site",
@@ -1243533,6 +1243556,10 @@
     "jpkudaemas.store",
     "jplgogoal.com",
     "jplpkp.com",
+    "jpm-digsig.cap-rx.com",
+    "jpm-transport.cap-rx.com",
+    "jpm-uat-digsig.cap-rx.com",
+    "jpm-uat-transport.cap-rx.com",
     "jpmaju.com",
     "jpmariobet.com",
     "jpmildcasino.xyz",
@@ -1244245,6 +1244272,7 @@
     "judi88.club",
     "judibebas.com",
     "judiblackjack.me",
+    "judiboisson.com",
     "judibola.com",
     "judibola.tech",
     "judibolacasino.com",
@@ -1244907,6 +1244935,7 @@
     "jvspinpartners.com",
     "jvspinpartners.net",
     "jvu.casino",
+    "jvzea-y40-wh4a-wdzm1-11122026-aa.pages.dev",
     "jw0.casino",
     "jw4.casino",
     "jw7casino.net",
@@ -1359783,7 +1359812,6 @@
     "whatarethebestonlinecasinos.lol",
     "whatcasino.com",
     "whatcasinos.com",
-    "whats-app-beta.vercel.app",
     "whats777.com",
     "whatsvip.com",
     "whbet8.com",

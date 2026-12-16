@@ -1,11 +1,9 @@
 {
-  "timestamp": "2026-12-16T08:24:44.754292Z",
+  "timestamp": "2026-12-16T19:20:13.049810Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 1,
-  "time_seconds": 44.31,
-  "domains": [
-    "precious-sherbet-96af1e.netlify.app"
-  ]
+  "candidate_count": 0,
+  "time_seconds": 50.422,
+  "domains": []
 }

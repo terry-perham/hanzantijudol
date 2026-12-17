@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-17T09:14:57.039187Z",
-  "candidate_count": 342616,
+  "timestamp": "2026-12-17T17:38:25.046426Z",
+  "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-17T09:16:08.852195Z"
-    },
-    "osint_community": {
-      "count": 0,
-      "file": "data/candidates_d.json",
-      "timestamp": "2026-12-17T09:16:10.702100Z"
+      "timestamp": "2026-12-17T17:39:34.463827Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-17T09:16:12.015658Z"
+      "timestamp": "2026-12-17T17:39:37.752479Z"
     },
-    "certificate_transparency": {
+    "osint_community": {
       "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-17T09:16:15.840850Z"
+      "file": "data/candidates_d.json",
+      "timestamp": "2026-12-17T17:39:38.226163Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-17T09:16:18.233679Z"
+      "timestamp": "2026-12-17T17:39:44.958695Z"
     },
     "platform_abuse_sweep": {
-      "count": 2,
+      "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-17T09:16:56.473358Z"
+      "timestamp": "2026-12-17T17:40:25.028092Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-17T17:40:26.557534Z"
     }
   },
   "domain_sources": {
@@ -26163,9 +26163,6 @@
     ],
     "17dfhg.com": [
       "curated_gambling_feeds"
-    ],
-    "17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "17good88.com": [
       "curated_gambling_feeds"
@@ -142893,6 +142890,9 @@
     ],
     "4c7.casino": [
       "curated_gambling_feeds"
+    ],
+    "4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "4casino.lol": [
       "curated_gambling_feeds"
@@ -503472,9 +503472,6 @@
     ],
     "dynaco3.com": [
       "curated_gambling_feeds"
-    ],
-    "dynad-61d-vogv-0wd69-12122026-aa.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "dynadot.pro": [
       "curated_gambling_feeds"
@@ -1036594,7 +1036591,6 @@
     "17candyspinz23.com",
     "17coolzino4733.com",
     "17dfhg.com",
-    "17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
     "17good88.com",
     "17hjdc.com",
     "17icecasino694.com",
@@ -1075504,6 +1075500,7 @@
     "4c59.casino",
     "4c6.casino",
     "4c7.casino",
+    "4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev",
     "4casino.lol",
     "4casinobonus.com",
     "4casoo.com",
@@ -1195697,7 +1195694,6 @@
     "dynabetcasino365.com",
     "dynabetsnl.com",
     "dynaco3.com",
-    "dynad-61d-vogv-0wd69-12122026-aa.pages.dev",
     "dynadot.pro",
     "dynafy5.com",
     "dynamic-boostwincasino.click",

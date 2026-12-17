@@ -1,12 +1,11 @@
 {
-  "timestamp": "2026-12-17T09:16:56.472732Z",
+  "timestamp": "2026-12-17T17:40:25.027421Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 2,
-  "time_seconds": 47.615,
+  "candidate_count": 1,
+  "time_seconds": 50.557,
   "domains": [
-    "17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev",
-    "dynad-61d-vogv-0wd69-12122026-aa.pages.dev"
+    "4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev"
   ]
 }

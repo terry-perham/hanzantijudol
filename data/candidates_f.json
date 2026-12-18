@@ -1,11 +1,13 @@
 {
-  "timestamp": "2026-12-17T21:49:02.084659Z",
+  "timestamp": "2026-12-18T03:52:50.746628Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 1,
-  "time_seconds": 50.148,
+  "candidate_count": 3,
+  "time_seconds": 44.242,
   "domains": [
-    "4c869amb-1kiaowddz-egggnad-y4wpvobulj.pages.dev"
+    "1943898-hsfvawd-zobzywr-56140024.pages.dev",
+    "322587094-fhctbuzu-aupyhziuyt-zertpzdk.pages.dev",
+    "tt2cv8je36-7k2mc9mps-znyxq8wd1-a39uiwuc3.pages.dev"
   ]
 }

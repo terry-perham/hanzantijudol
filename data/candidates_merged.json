@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-18T03:50:49.743776Z",
-  "candidate_count": 342617,
+  "timestamp": "2026-12-18T11:58:14.087521Z",
+  "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-18T03:52:06.497455Z"
+      "timestamp": "2026-12-18T11:59:34.887957Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-18T03:52:08.867833Z"
+      "timestamp": "2026-12-18T11:59:38.168295Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-18T03:52:12.491519Z"
-    },
-    "certificate_transparency": {
-      "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-18T03:52:13.961696Z"
+      "timestamp": "2026-12-18T11:59:38.674469Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-18T03:52:15.714916Z"
+      "timestamp": "2026-12-18T11:59:44.944113Z"
     },
     "platform_abuse_sweep": {
-      "count": 3,
+      "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-18T03:52:50.747227Z"
+      "timestamp": "2026-12-18T12:00:22.709560Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-18T12:00:27.169376Z"
     }
   },
   "domain_sources": {
@@ -29103,9 +29103,6 @@
     ],
     "194368.com": [
       "curated_gambling_feeds"
-    ],
-    "1943898-hsfvawd-zobzywr-56140024.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "1943ky.com": [
       "curated_gambling_feeds"
@@ -119316,9 +119313,6 @@
     ],
     "32258.vip": [
       "curated_gambling_feeds"
-    ],
-    "322587094-fhctbuzu-aupyhziuyt-zertpzdk.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "3225ky.com": [
       "curated_gambling_feeds"
@@ -840292,6 +840286,9 @@
     "qng.casino": [
       "curated_gambling_feeds"
     ],
+    "qntkiiei-ps2a9wqp-n9wdi4k-dgqpdnhqem.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "qo1u9s5n.vip": [
       "curated_gambling_feeds"
     ],
@@ -945580,9 +945577,6 @@
     "tt28d.com": [
       "curated_gambling_feeds"
     ],
-    "tt2cv8je36-7k2mc9mps-znyxq8wd1-a39uiwuc3.pages.dev": [
-      "platform_abuse_sweep"
-    ],
     "tt3.casino": [
       "curated_gambling_feeds"
     ],
@@ -1037577,7 +1037571,6 @@
     "1942ky.com",
     "1943-casino.buzz",
     "194368.com",
-    "1943898-hsfvawd-zobzywr-56140024.pages.dev",
     "1943ky.com",
     "1944ky.com",
     "1944n.com",
@@ -1067648,7 +1067641,6 @@
     "3224yl.com",
     "322522.com",
     "32258.vip",
-    "322587094-fhctbuzu-aupyhziuyt-zertpzdk.pages.dev",
     "3225ky.com",
     "32269.vip",
     "3226ky.com",
@@ -1307973,6 +1307965,7 @@
     "qnbfinancial.com",
     "qne.casino",
     "qng.casino",
+    "qntkiiei-ps2a9wqp-n9wdi4k-dgqpdnhqem.pages.dev",
     "qo1u9s5n.vip",
     "qo5.casino",
     "qo7.casino",
@@ -1343069,7 +1343062,6 @@
     "tt258.cn",
     "tt2823.com",
     "tt28d.com",
-    "tt2cv8je36-7k2mc9mps-znyxq8wd1-a39uiwuc3.pages.dev",
     "tt3.casino",
     "tt3979.com",
     "tt43370.com",

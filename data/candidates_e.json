@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T17:25:50.166709Z",
+  "timestamp": "2026-12-18T21:35:52.596805Z",
   "method": "curated_gambling_feeds",
   "source_count": 3,
   "source_yield": {
@@ -8,7 +8,7 @@
     "hagezi_gambling_domains": 0
   },
   "candidate_count": 342614,
-  "time_seconds": 2.63,
+  "time_seconds": 1.948,
   "domains": [
     "0-10-7.casino",
     "0-2-0-7.casino",

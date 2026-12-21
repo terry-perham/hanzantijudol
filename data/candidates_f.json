@@ -1,13 +1,12 @@
 {
-  "timestamp": "2026-12-21T03:53:37.116761Z",
+  "timestamp": "2026-12-21T14:11:28.082436Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 3,
-  "time_seconds": 44.743,
+  "candidate_count": 2,
+  "time_seconds": 44.531,
   "domains": [
-    "3460656653-reotrxzpnc-kologqdwdw-ploygdu.pages.dev",
-    "4t523efeo-szmzpvnihl-5db39txn-5507wdhv93.pages.dev",
-    "writhecnywddex.pages.dev"
+    "amazon-shopping-website.vercel.app",
+    "juc-ydolp-492d-058l-wd6-dl29.pages.dev"
   ]
 }

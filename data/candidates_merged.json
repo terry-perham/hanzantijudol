@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-21T14:09:32.634807Z",
+  "timestamp": "2026-12-21T22:23:27.743967Z",
   "candidate_count": 342616,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-21T14:10:43.545154Z"
-    },
-    "osint_community": {
-      "count": 0,
-      "file": "data/candidates_d.json",
-      "timestamp": "2026-12-21T14:10:45.252313Z"
+      "timestamp": "2026-12-21T22:24:35.884651Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-21T14:10:46.433499Z"
+      "timestamp": "2026-12-21T22:24:39.210995Z"
+    },
+    "osint_community": {
+      "count": 0,
+      "file": "data/candidates_d.json",
+      "timestamp": "2026-12-21T22:24:40.967752Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-21T14:10:52.277658Z"
-    },
-    "certificate_transparency": {
-      "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-21T14:11:20.435377Z"
+      "timestamp": "2026-12-21T22:24:46.204420Z"
     },
     "platform_abuse_sweep": {
       "count": 2,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-21T14:11:28.083225Z"
+      "timestamp": "2026-12-21T22:25:25.558265Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-21T22:25:34.545424Z"
     }
   },
   "domain_sources": {

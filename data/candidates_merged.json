@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-21T22:23:27.743967Z",
-  "candidate_count": 342616,
+  "timestamp": "2026-12-22T05:25:47.353512Z",
+  "candidate_count": 342617,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-21T22:24:35.884651Z"
+      "timestamp": "2026-12-22T05:27:01.193177Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-21T22:24:39.210995Z"
+      "timestamp": "2026-12-22T05:27:03.529557Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-21T22:24:40.967752Z"
+      "timestamp": "2026-12-22T05:27:05.107363Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-21T22:24:46.204420Z"
-    },
-    "platform_abuse_sweep": {
-      "count": 2,
-      "file": "data/candidates_f.json",
-      "timestamp": "2026-12-21T22:25:25.558265Z"
+      "timestamp": "2026-12-22T05:27:10.559945Z"
     },
     "certificate_transparency": {
       "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-21T22:25:34.545424Z"
+      "timestamp": "2026-12-22T05:27:23.137736Z"
+    },
+    "platform_abuse_sweep": {
+      "count": 3,
+      "file": "data/candidates_f.json",
+      "timestamp": "2026-12-22T05:27:46.503799Z"
     }
   },
   "domain_sources": {
@@ -129289,6 +129289,9 @@
     "3875x.com": [
       "curated_gambling_feeds"
     ],
+    "38770778-ao7n5p9-xqzlrkrc-54uwdf8.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "387783333.com": [
       "curated_gambling_feeds"
     ],
@@ -133260,6 +133263,9 @@
     ],
     "4055555.com": [
       "curated_gambling_feeds"
+    ],
+    "4055585-p6pta8ep-svriqlca-jewdfwzcgh.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "405567.com": [
       "curated_gambling_feeds"
@@ -247362,9 +247368,6 @@
     ],
     "amazon-gamingslots.com": [
       "curated_gambling_feeds"
-    ],
-    "amazon-shopping-website.vercel.app": [
-      "platform_abuse_sweep"
     ],
     "amazon-slots-casino.ca": [
       "curated_gambling_feeds"
@@ -577540,6 +577543,9 @@
     "hi699.com": [
       "curated_gambling_feeds"
     ],
+    "hi6ov1u0-yxkwwde-uuuzyngu6-zjciudfw.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "hi7-casino.xyz": [
       "curated_gambling_feeds"
     ],
@@ -644439,9 +644445,6 @@
     ],
     "jublaacasino.se": [
       "curated_gambling_feeds"
-    ],
-    "juc-ydolp-492d-058l-wd6-dl29.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "jucatorul.ro": [
       "curated_gambling_feeds"
@@ -1070969,6 +1070972,7 @@
     "3874-casino.buzz",
     "387538.com",
     "3875x.com",
+    "38770778-ao7n5p9-xqzlrkrc-54uwdf8.pages.dev",
     "387783333.com",
     "387786666.com",
     "3877888.com",
@@ -1072293,6 +1072297,7 @@
     "4054-casino.buzz",
     "4054.casino",
     "4055555.com",
+    "4055585-p6pta8ep-svriqlca-jewdfwzcgh.pages.dev",
     "405567.com",
     "405599.com",
     "40568.casino",
@@ -1110327,7 +1110332,6 @@
     "amazon-gameingslots.com",
     "amazon-gaming-slots.com",
     "amazon-gamingslots.com",
-    "amazon-shopping-website.vercel.app",
     "amazon-slots-casino.ca",
     "amazon-slots-casino.com",
     "amazon-slots-casino.de",
@@ -1220386,6 +1220390,7 @@
     "hi678f0.com",
     "hi678f9.com",
     "hi699.com",
+    "hi6ov1u0-yxkwwde-uuuzyngu6-zjciudfw.pages.dev",
     "hi7-casino.xyz",
     "hi708.com",
     "hi718.com",
@@ -1242686,7 +1242691,6 @@
     "jubla.com",
     "jubla.se",
     "jublaacasino.se",
-    "juc-ydolp-492d-058l-wd6-dl29.pages.dev",
     "jucatorul.ro",
     "judgecasino.com",
     "judi-slots.com",

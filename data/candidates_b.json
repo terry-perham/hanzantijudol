@@ -1,16 +1,8 @@
 {
-  "timestamp": "2026-12-22T20:44:06.962726Z",
+  "timestamp": "2026-12-23T01:02:50.864133Z",
   "method": "certificate_transparency",
   "keywords_searched": 5,
-  "candidate_count": 7,
-  "time_seconds": 37.559,
-  "domains": [
-    "cibolocreekquiltersguild.com",
-    "jpm-digsig.cap-rx.com",
-    "jpm-transport.cap-rx.com",
-    "jpm-uat-digsig.cap-rx.com",
-    "jpm-uat-transport.cap-rx.com",
-    "judi-slot--bankjago.shamrockcolony.com",
-    "judiboisson.com"
-  ]
+  "candidate_count": 0,
+  "time_seconds": 20.9,
+  "domains": []
 }

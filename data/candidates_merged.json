@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-22T20:41:50.981919Z",
-  "candidate_count": 342624,
+  "timestamp": "2026-12-23T01:01:15.830650Z",
+  "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-22T20:43:29.403454Z"
+      "timestamp": "2026-12-23T01:02:29.963685Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-22T20:43:32.133383Z"
+      "timestamp": "2026-12-23T01:02:33.120219Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-22T20:43:32.476524Z"
+      "timestamp": "2026-12-23T01:02:34.570541Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-22T20:43:38.749980Z"
+      "timestamp": "2026-12-23T01:02:40.105254Z"
     },
     "certificate_transparency": {
-      "count": 7,
+      "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-22T20:44:06.963334Z"
+      "timestamp": "2026-12-23T01:02:50.864754Z"
     },
     "platform_abuse_sweep": {
-      "count": 3,
+      "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-22T20:44:14.083590Z"
+      "timestamp": "2026-12-23T01:03:19.572215Z"
     }
   },
   "domain_sources": {
@@ -464338,9 +464338,6 @@
     "cibillfish.org": [
       "curated_gambling_feeds"
     ],
-    "cibolocreekquiltersguild.com": [
-      "certificate_transparency"
-    ],
     "cici303win.xyz": [
       "curated_gambling_feeds"
     ],
@@ -642331,18 +642328,6 @@
     "jplpkp.com": [
       "curated_gambling_feeds"
     ],
-    "jpm-digsig.cap-rx.com": [
-      "certificate_transparency"
-    ],
-    "jpm-transport.cap-rx.com": [
-      "certificate_transparency"
-    ],
-    "jpm-uat-digsig.cap-rx.com": [
-      "certificate_transparency"
-    ],
-    "jpm-uat-transport.cap-rx.com": [
-      "certificate_transparency"
-    ],
     "jpmaju.com": [
       "curated_gambling_feeds"
     ],
@@ -644458,9 +644443,6 @@
     "judgecasino.com": [
       "curated_gambling_feeds"
     ],
-    "judi-slot--bankjago.shamrockcolony.com": [
-      "certificate_transparency"
-    ],
     "judi-slots.com": [
       "curated_gambling_feeds"
     ],
@@ -644478,9 +644460,6 @@
     ],
     "judiblackjack.me": [
       "curated_gambling_feeds"
-    ],
-    "judiboisson.com": [
-      "certificate_transparency"
     ],
     "judibola.com": [
       "curated_gambling_feeds"
@@ -665289,9 +665268,6 @@
     ],
     "kta4l6.bet": [
       "curated_gambling_feeds"
-    ],
-    "ktfwd-6a0w-r7o-1smtw-ywkpn.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "ktg88.fun": [
       "curated_gambling_feeds"
@@ -760116,9 +760092,6 @@
     ],
     "nnq.casino": [
       "curated_gambling_feeds"
-    ],
-    "nnq966t8iz-udbvzp1yz2-w4vda2z-myebyfmwd.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "nnslots.shop": [
       "curated_gambling_feeds"
@@ -923089,6 +923062,9 @@
     "t2b88.net": [
       "curated_gambling_feeds"
     ],
+    "t2bz296pn-zhinjqwhwd-78375558-z264ie7iu.pages.dev": [
+      "platform_abuse_sweep"
+    ],
     "t2z.casino": [
       "curated_gambling_feeds"
     ],
@@ -923163,9 +923139,6 @@
     ],
     "t3n.casino": [
       "curated_gambling_feeds"
-    ],
-    "t3oedwd1-bhoyx8z1-oxtakdjio-4348019.pages.dev": [
-      "platform_abuse_sweep"
     ],
     "t40888.com": [
       "curated_gambling_feeds"
@@ -1182676,7 +1182649,6 @@
     "cialisokl.com",
     "cibenew.site",
     "cibillfish.org",
-    "cibolocreekquiltersguild.com",
     "cici303win.xyz",
     "cici4d.top",
     "cicitzeus.site",
@@ -1242007,10 +1241979,6 @@
     "jpkudaemas.store",
     "jplgogoal.com",
     "jplpkp.com",
-    "jpm-digsig.cap-rx.com",
-    "jpm-transport.cap-rx.com",
-    "jpm-uat-digsig.cap-rx.com",
-    "jpm-uat-transport.cap-rx.com",
     "jpmaju.com",
     "jpmariobet.com",
     "jpmildcasino.xyz",
@@ -1242716,14 +1242684,12 @@
     "jublaacasino.se",
     "jucatorul.ro",
     "judgecasino.com",
-    "judi-slot--bankjago.shamrockcolony.com",
     "judi-slots.com",
     "judi39.xyz",
     "judi88.asia",
     "judi88.club",
     "judibebas.com",
     "judiblackjack.me",
-    "judiboisson.com",
     "judibola.com",
     "judibola.tech",
     "judibolacasino.com",
@@ -1249660,7 +1249626,6 @@
     "kt7complaint.xyz",
     "kt88.pro",
     "kta4l6.bet",
-    "ktfwd-6a0w-r7o-1smtw-ywkpn.pages.dev",
     "ktg88.fun",
     "ktgpoker.com",
     "ktj.casino",
@@ -1281269,7 +1281234,6 @@
     "nnokcasino.com",
     "nnp.casino",
     "nnq.casino",
-    "nnq966t8iz-udbvzp1yz2-w4vda2z-myebyfmwd.pages.dev",
     "nnslots.shop",
     "nnvcasino.org",
     "nnwud.com",
@@ -1335593,6 +1335557,7 @@
     "t27888.com",
     "t29888.com",
     "t2b88.net",
+    "t2bz296pn-zhinjqwhwd-78375558-z264ie7iu.pages.dev",
     "t2z.casino",
     "t30888.com",
     "t31888.com",
@@ -1335618,7 +1335583,6 @@
     "t3a.casino",
     "t3index.com",
     "t3n.casino",
-    "t3oedwd1-bhoyx8z1-oxtakdjio-4348019.pages.dev",
     "t40888.com",
     "t40ho63.com",
     "t41668.com",

@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-23T09:32:29.718210Z",
+  "timestamp": "2026-12-23T18:39:09.460068Z",
   "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-23T09:33:37.385670Z"
-    },
-    "curated_gambling_feeds": {
-      "count": 342614,
-      "file": "data/candidates_e.json",
-      "timestamp": "2026-12-23T09:33:40.177272Z"
+      "timestamp": "2026-12-23T18:40:26.562411Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-23T09:33:40.178172Z"
+      "timestamp": "2026-12-23T18:40:28.271058Z"
+    },
+    "curated_gambling_feeds": {
+      "count": 342614,
+      "file": "data/candidates_e.json",
+      "timestamp": "2026-12-23T18:40:29.156325Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-23T09:33:46.587651Z"
+      "timestamp": "2026-12-23T18:40:35.622279Z"
     },
     "certificate_transparency": {
       "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-23T09:33:59.311448Z"
+      "timestamp": "2026-12-23T18:41:03.894588Z"
     },
     "platform_abuse_sweep": {
       "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-23T09:34:21.503637Z"
+      "timestamp": "2026-12-23T18:41:10.444667Z"
     }
   },
   "domain_sources": {
@@ -234162,6 +234162,9 @@
     ],
     "9betweb.com": [
       "curated_gambling_feeds"
+    ],
+    "9bfx-laoj-fyx-84m-d4wd-4jo.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "9bi.casino": [
       "curated_gambling_feeds"
@@ -923062,9 +923065,6 @@
     "t2b88.net": [
       "curated_gambling_feeds"
     ],
-    "t2bz296pn-zhinjqwhwd-78375558-z264ie7iu.pages.dev": [
-      "platform_abuse_sweep"
-    ],
     "t2z.casino": [
       "curated_gambling_feeds"
     ],
@@ -1105924,6 +1105924,7 @@
     "9betsport.xyz",
     "9betsx.com",
     "9betweb.com",
+    "9bfx-laoj-fyx-84m-d4wd-4jo.pages.dev",
     "9bi.casino",
     "9blfunbetgx3.com",
     "9bm.info",
@@ -1335557,7 +1335558,6 @@
     "t27888.com",
     "t29888.com",
     "t2b88.net",
-    "t2bz296pn-zhinjqwhwd-78375558-z264ie7iu.pages.dev",
     "t2z.casino",
     "t30888.com",
     "t31888.com",

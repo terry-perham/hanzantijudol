@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-23T09:34:21.503010Z",
+  "timestamp": "2026-12-23T18:41:10.443988Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 1,
-  "time_seconds": 44.11,
+  "time_seconds": 43.876,
   "domains": [
-    "t2bz296pn-zhinjqwhwd-78375558-z264ie7iu.pages.dev"
+    "9bfx-laoj-fyx-84m-d4wd-4jo.pages.dev"
   ]
 }

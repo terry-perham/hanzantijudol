@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-24T01:13:21.758319Z",
+  "timestamp": "2026-12-24T09:51:04.389214Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
   "candidate_count": 0,
-  "time_seconds": 134.418,
+  "time_seconds": 43.795,
   "domains": []
 }

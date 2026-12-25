@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-24T18:17:05.316060Z",
-  "candidate_count": 342614,
+  "timestamp": "2026-12-25T01:04:13.870637Z",
+  "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-24T18:18:21.953746Z"
-    },
-    "osint_community": {
-      "count": 0,
-      "file": "data/candidates_d.json",
-      "timestamp": "2026-12-24T18:18:23.658338Z"
+      "timestamp": "2026-12-25T01:05:23.294770Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-24T18:18:24.767643Z"
+      "timestamp": "2026-12-25T01:05:26.030707Z"
     },
-    "certificate_transparency": {
+    "osint_community": {
       "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-24T18:18:28.613192Z"
+      "file": "data/candidates_d.json",
+      "timestamp": "2026-12-25T01:05:26.031497Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-24T18:18:30.628852Z"
+      "timestamp": "2026-12-25T01:05:32.670307Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-25T01:05:46.308883Z"
     },
     "platform_abuse_sweep": {
-      "count": 0,
+      "count": 1,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-24T18:19:06.043686Z"
+      "timestamp": "2026-12-25T01:06:09.366254Z"
     }
   },
   "domain_sources": {
@@ -515124,6 +515124,9 @@
     ],
     "evostotocasino.com": [
       "curated_gambling_feeds"
+    ],
+    "evotv-4il-ext8-dbbet-08122026-aa.pages.dev": [
+      "platform_abuse_sweep"
     ],
     "evouhs.com": [
       "curated_gambling_feeds"
@@ -1199575,6 +1199578,7 @@
     "evospincasino.se",
     "evostoto88.com",
     "evostotocasino.com",
+    "evotv-4il-ext8-dbbet-08122026-aa.pages.dev",
     "evouhs.com",
     "evpokers.com",
     "evra-casino.com",

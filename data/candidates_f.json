@@ -1,9 +1,11 @@
 {
-  "timestamp": "2026-12-24T18:19:06.042915Z",
+  "timestamp": "2026-12-25T01:06:09.365711Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 0,
-  "time_seconds": 44.083,
-  "domains": []
+  "candidate_count": 1,
+  "time_seconds": 46.065,
+  "domains": [
+    "evotv-4il-ext8-dbbet-08122026-aa.pages.dev"
+  ]
 }

@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-30T04:49:55.692098Z",
-  "candidate_count": 342616,
+  "timestamp": "2026-12-30T13:39:26.451122Z",
+  "candidate_count": 342615,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-30T04:51:02.111455Z"
+      "timestamp": "2026-12-30T13:40:49.258435Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-30T04:51:04.446744Z"
+      "timestamp": "2026-12-30T13:40:51.936511Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-30T04:51:04.447468Z"
+      "timestamp": "2026-12-30T13:40:51.937405Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-30T04:51:11.490865Z"
-    },
-    "platform_abuse_sweep": {
-      "count": 2,
-      "file": "data/candidates_f.json",
-      "timestamp": "2026-12-30T04:51:47.449342Z"
+      "timestamp": "2026-12-30T13:40:58.649859Z"
     },
     "certificate_transparency": {
       "count": 0,
       "file": "data/candidates_b.json",
-      "timestamp": "2026-12-30T04:52:24.107832Z"
+      "timestamp": "2026-12-30T13:41:26.538412Z"
+    },
+    "platform_abuse_sweep": {
+      "count": 1,
+      "file": "data/candidates_f.json",
+      "timestamp": "2026-12-30T13:41:35.199411Z"
     }
   },
   "domain_sources": {
@@ -282232,6 +282232,9 @@
     "bet-explorer.com": [
       "curated_gambling_feeds"
     ],
+    "bet-facebook.blogspot.com": [
+      "platform_abuse_sweep"
+    ],
     "bet-fair.asia": [
       "curated_gambling_feeds"
     ],
@@ -329256,9 +329259,6 @@
     ],
     "bybetcasino1.com": [
       "curated_gambling_feeds"
-    ],
-    "bybit-beta.vercel.app": [
-      "platform_abuse_sweep"
     ],
     "bycasino-adresi.com": [
       "curated_gambling_feeds"
@@ -990367,9 +990367,6 @@
     "whatcasinos.com": [
       "curated_gambling_feeds"
     ],
-    "whats-app-beta.vercel.app": [
-      "platform_abuse_sweep"
-    ],
     "whats777.com": [
       "curated_gambling_feeds"
     ],
@@ -1121950,6 +1121947,7 @@
     "bet-experts.com",
     "bet-experts.eu",
     "bet-explorer.com",
+    "bet-facebook.blogspot.com",
     "bet-fair.asia",
     "bet-fido.com",
     "bet-fmcasino.com",
@@ -1137625,7 +1137623,6 @@
     "bybet2.casino",
     "bybet3.casino",
     "bybetcasino1.com",
-    "bybit-beta.vercel.app",
     "bycasino-adresi.com",
     "bycasino-casinoadres.com",
     "bycasino-erisim.com",
@@ -1357995,7 +1357992,6 @@
     "whatarethebestonlinecasinos.lol",
     "whatcasino.com",
     "whatcasinos.com",
-    "whats-app-beta.vercel.app",
     "whats777.com",
     "whatsvip.com",
     "whbet8.com",

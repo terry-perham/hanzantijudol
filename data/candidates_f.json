@@ -1,12 +1,11 @@
 {
-  "timestamp": "2026-12-30T04:51:47.448689Z",
+  "timestamp": "2026-12-30T13:41:35.198867Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 2,
-  "time_seconds": 45.332,
+  "candidate_count": 1,
+  "time_seconds": 45.935,
   "domains": [
-    "bybit-beta.vercel.app",
-    "whats-app-beta.vercel.app"
+    "bet-facebook.blogspot.com"
   ]
 }

@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-29T21:44:58.000403Z",
-  "candidate_count": 342615,
+  "timestamp": "2026-12-30T04:49:55.692098Z",
+  "candidate_count": 342616,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2026-12-29T21:46:15.856790Z"
+      "timestamp": "2026-12-30T04:51:02.111455Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2026-12-29T21:46:18.642286Z"
+      "timestamp": "2026-12-30T04:51:04.446744Z"
     },
     "osint_community": {
       "count": 0,
       "file": "data/candidates_d.json",
-      "timestamp": "2026-12-29T21:46:18.643528Z"
-    },
-    "certificate_transparency": {
-      "count": 0,
-      "file": "data/candidates_b.json",
-      "timestamp": "2026-12-29T21:46:23.348166Z"
+      "timestamp": "2026-12-30T04:51:04.447468Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2026-12-29T21:46:26.114947Z"
+      "timestamp": "2026-12-30T04:51:11.490865Z"
     },
     "platform_abuse_sweep": {
-      "count": 1,
+      "count": 2,
       "file": "data/candidates_f.json",
-      "timestamp": "2026-12-29T21:47:00.982778Z"
+      "timestamp": "2026-12-30T04:51:47.449342Z"
+    },
+    "certificate_transparency": {
+      "count": 0,
+      "file": "data/candidates_b.json",
+      "timestamp": "2026-12-30T04:52:24.107832Z"
     }
   },
   "domain_sources": {
@@ -990367,6 +990367,9 @@
     "whatcasinos.com": [
       "curated_gambling_feeds"
     ],
+    "whats-app-beta.vercel.app": [
+      "platform_abuse_sweep"
+    ],
     "whats777.com": [
       "curated_gambling_feeds"
     ],
@@ -1357992,6 +1357995,7 @@
     "whatarethebestonlinecasinos.lol",
     "whatcasino.com",
     "whatcasinos.com",
+    "whats-app-beta.vercel.app",
     "whats777.com",
     "whatsvip.com",
     "whbet8.com",

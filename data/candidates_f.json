@@ -1,13 +1,9 @@
 {
-  "timestamp": "2026-12-31T04:57:19.586824Z",
+  "timestamp": "2026-12-31T13:54:50.310085Z",
   "method": "platform_abuse_sweep",
   "platform_count": 8,
   "query_count": 48,
-  "candidate_count": 3,
-  "time_seconds": 44.698,
-  "domains": [
-    "beta-instagram.vercel.app",
-    "spotify-client-beta.vercel.app",
-    "trustwalletindia-beta.vercel.app"
-  ]
+  "candidate_count": 0,
+  "time_seconds": 50.161,
+  "domains": []
 }

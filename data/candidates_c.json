@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-01T05:15:17.297012Z",
+  "timestamp": "2027-01-01T14:35:34.622714Z",
   "method": "government_scanning",
   "keyword_count": 4,
   "candidate_count": 0,
-  "time_seconds": 9.847,
+  "time_seconds": 8.55,
   "domains": []
 }

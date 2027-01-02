@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-02T04:46:12.994633Z",
+  "timestamp": "2027-01-02T13:00:46.606702Z",
   "method": "osint_community",
   "source_count": 4,
   "candidate_count": 0,
-  "time_seconds": 1.648,
+  "time_seconds": 3.613,
   "domains": []
 }

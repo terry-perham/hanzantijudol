@@ -1,36 +1,36 @@
 {
-  "timestamp": "2027-01-02T04:45:03.739348Z",
-  "candidate_count": 343352,
+  "timestamp": "2027-01-02T12:59:24.760090Z",
+  "candidate_count": 343347,
   "by_method": {
     "google_dorking": {
       "count": 0,
       "file": "data/candidates_a.json",
-      "timestamp": "2027-01-02T04:46:11.339219Z"
-    },
-    "osint_community": {
-      "count": 0,
-      "file": "data/candidates_d.json",
-      "timestamp": "2027-01-02T04:46:12.995152Z"
+      "timestamp": "2027-01-02T13:00:42.988982Z"
     },
     "curated_gambling_feeds": {
       "count": 342614,
       "file": "data/candidates_e.json",
-      "timestamp": "2027-01-02T04:46:14.206749Z"
+      "timestamp": "2027-01-02T13:00:45.217889Z"
+    },
+    "osint_community": {
+      "count": 0,
+      "file": "data/candidates_d.json",
+      "timestamp": "2027-01-02T13:00:46.607360Z"
     },
     "government_scanning": {
       "count": 0,
       "file": "data/candidates_c.json",
-      "timestamp": "2027-01-02T04:46:20.083042Z"
+      "timestamp": "2027-01-02T13:00:53.136533Z"
     },
     "platform_abuse_sweep": {
       "count": 0,
       "file": "data/candidates_f.json",
-      "timestamp": "2027-01-02T04:46:55.841267Z"
+      "timestamp": "2027-01-02T13:01:30.433602Z"
     },
     "certificate_transparency": {
-      "count": 757,
+      "count": 752,
       "file": "data/candidates_b.json",
-      "timestamp": "2027-01-02T04:46:56.732136Z"
+      "timestamp": "2027-01-02T13:01:49.733799Z"
     }
   },
   "domain_sources": {
@@ -90570,9 +90570,6 @@
     ],
     "1xmulti88.com": [
       "curated_gambling_feeds"
-    ],
-    "1xn--1688-slot---ed8a1h0a4gzo.planetcataloging.org": [
-      "certificate_transparency"
     ],
     "1xnexus.com": [
       "curated_gambling_feeds"
@@ -478233,9 +478230,6 @@
     "cybetcasino.nl": [
       "curated_gambling_feeds"
     ],
-    "cybs.xyz": [
-      "certificate_transparency"
-    ],
     "cyclegreateryellowstone.com": [
       "curated_gambling_feeds"
     ],
@@ -584825,9 +584819,6 @@
     "hqbet6188.com": [
       "curated_gambling_feeds"
     ],
-    "hqcts.cn": [
-      "certificate_transparency"
-    ],
     "hqdljz.com": [
       "curated_gambling_feeds"
     ],
@@ -601147,9 +601138,6 @@
     ],
     "investorscare.com": [
       "curated_gambling_feeds"
-    ],
-    "invintory.com": [
-      "certificate_transparency"
     ],
     "invitecraft.com": [
       "curated_gambling_feeds"
@@ -1011008,9 +1010996,6 @@
     "xn--pg-slot--rqzuj6azy.bigbusinessnetworks.com": [
       "certificate_transparency"
     ],
-    "xn--pg-slot--utz3e1fb1kc.mersinbu.com": [
-      "certificate_transparency"
-    ],
     "xn--pg-slot--utz3h6a4gc53a5b.cometapress.com": [
       "certificate_transparency"
     ],
@@ -1060294,7 +1060279,6 @@
     "1xmobile.com",
     "1xmobyjy.top",
     "1xmulti88.com",
-    "1xn--1688-slot---ed8a1h0a4gzo.planetcataloging.org",
     "1xnexus.com",
     "1xoriginal.com",
     "1xoso.com",
@@ -1189513,7 +1189497,6 @@
     "cybet-casino.com.de",
     "cybet.com",
     "cybetcasino.nl",
-    "cybs.xyz",
     "cyclegreateryellowstone.com",
     "cycling-games.com",
     "cyclingbase.com",
@@ -1225042,7 +1225025,6 @@
     "hq88casino.com",
     "hqb.casino",
     "hqbet6188.com",
-    "hqcts.cn",
     "hqdljz.com",
     "hqg01.net",
     "hqg02.net",
@@ -1230483,7 +1230465,6 @@
     "investopedia.today",
     "investors-protect.com",
     "investorscare.com",
-    "invintory.com",
     "invitecraft.com",
     "inw.casino",
     "iny.casino",
@@ -1367099,7 +1367080,6 @@
     "xn--pg-slot--poz4irb3fa9tra7b5rrcgr1g.beyondtheduel.com",
     "xn--pg-slot--poz4irb3fa9tra7b5rrcgr1g.ukrainian-language.com",
     "xn--pg-slot--rqzuj6azy.bigbusinessnetworks.com",
-    "xn--pg-slot--utz3e1fb1kc.mersinbu.com",
     "xn--pg-slot--utz3h6a4gc53a5b.cometapress.com",
     "xn--pg-slot--zpztg5b8f2b1xtd.captain.growth.angage.com",
     "xn--pg-slot--zpztg5b8f2b1xtd.onstarshipsanddragonwings.com",
